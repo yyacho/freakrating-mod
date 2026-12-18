@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "files": [
+    { "remote": "mod/accounts-ui.js", "local": "mod/accounts-ui.js" },
+    { "remote": "mod/stencil.frmod", "local": "mod/stencil.frmod" },
+    { "remote": "app/main.js", "local": "resources/app/dist/main/main.js", "restart": true },
+    { "remote": "app/preload.js", "local": "resources/app/dist/preload/preload.js", "restart": true }
+  ]
+}
